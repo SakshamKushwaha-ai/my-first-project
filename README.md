@@ -1,2 +1,10 @@
-# my-first-project
-bhi use kar sakte ho: My first GitHub repository for learning AI, ML, and Web Development.
+# My First Project
+
+Welcome to my first GitHub repository.
+
+I am learning:
+- AI/ML
+- Web Development
+- Git & GitHub
+
+This repository will contain my learning projects and experiments.
