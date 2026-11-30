@@ -7,4 +7,4 @@ I am learning:
 - Web Development
 - Git & GitHub
 
-This repository will contain my learning projects and experiments.
+This repository will contain my learning projects and experiment.
